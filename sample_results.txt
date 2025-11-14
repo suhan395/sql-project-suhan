@@ -1,0 +1,11 @@
+Sample results (example outputs):
+
+-- Users from Bhubaneswar
+user_id|name|email|city|created_at
+1|Amit Kumar|amit@example.com|Bhubaneswar|2025-11-14
+
+-- Order summary aggregated (calculated_total)
+order_id|customer|order_date|calculated_total
+101|Amit Kumar|2025-10-01|3198.0
+102|Priya Singh|2025-10-03|98.0
+103|Amit Kumar|2025-10-05|547.0
